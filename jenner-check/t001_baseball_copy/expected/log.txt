@@ -1,0 +1,15 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data baseball;
+5          set sashelp.baseball;
+6          run;
+
+NOTE: There were 68 observations read from the data set SASHELP.BASEBALL.
+NOTE: The data set WORK.BASEBALL has 68 observations and 24 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
