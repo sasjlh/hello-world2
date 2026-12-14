@@ -1,0 +1,1 @@
+{"bundle":"t001_baseball_copy","source_file":"p1.sas","source_blob_sha":"b88376e35dc4363bfddb0a608154ddfec9de15b0","source_commit":"b73f599f23d4d24d5229a01f0bd52988550519ca","notes":"p1.sas copied byte-identical; reads sashelp.baseball, so no input data; autoexec caps rows at 100."}
